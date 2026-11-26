@@ -15,6 +15,20 @@ public class Problema02 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
+        int contador = 1;
+        int limite = 10;
+        int resultado;
+        String reporte = "";
+
+        while (contador <= limite) {
+            resultado = contador * (contador + 1);
+
+            reporte = String.format("%s%d\n", reporte, resultado);
+
+            contador = contador + 1;
+        }
+
+        System.out.printf("%s", reporte);
     }
-    
+
 }
